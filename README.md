@@ -6,18 +6,7 @@ This is a proof-of-concept project demonstrating advanced browser automation pat
 
 ## 📹 Demonstration Video
 
-**[Watch the Full Demonstration Video](#)** *(Link to be added after recording)*
-
-The video walkthrough covers:
-- Complete setup and configuration
-- Dependency installation and build process
-- Live demonstration of all features
-- Stealth techniques in action
-- Database and logging inspection
-- Architecture overview
-- Troubleshooting guidance
-
-See [VIDEO_GUIDE.md](VIDEO_GUIDE.md) for the complete recording guide and script.
+**[Watch the Full Demonstration Video](https://drive.google.com/file/d/1WqMl_K6Re0ruhf_Zph2AM7qQJk1FRJKm/view?usp=sharing)** 
 
 ## ⚠️ Important Disclaimers
 
@@ -89,8 +78,8 @@ linkedin-automation-poc/
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd linkedin-automation-poc
+git clone https://github.com/H-G-Harsh/Linkedin-automation.git
+cd Linkedin-automation
 ```
 
 2. Install dependencies:
@@ -111,19 +100,9 @@ cp .env.example .env
 
 5. Review and customize `config.yaml` as needed
 
-### Building
-
-```bash
-go build -o linkedin-bot ./cmd/app
-```
-
 ### Running
 
 ```bash
-# Run with default config
-./linkedin-bot
-
-# Or use go run
 go run ./cmd/app/main.go
 ```
 
