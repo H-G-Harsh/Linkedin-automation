@@ -1,0 +1,74 @@
+# LinkedIn Automation POC Configuration
+# ⚠️ EDUCATIONAL USE ONLY - NOT FOR PRODUCTION
+
+browser:
+  headless: false
+  timeout: 60
+  user_data_dir: "./data/browser_profile"
+  viewport:
+    min_width: 1280
+    max_width: 1920
+    min_height: 720
+    max_height: 1080
+
+rate_limits:
+  max_connections_per_day: 50
+  max_messages_per_day: 30
+  min_action_delay_ms: 500    # Reduced for testing
+  max_action_delay_ms: 2000   # Reduced for testing
+  typing_delay_ms_min: 50
+  typing_delay_ms_max: 150
+
+business_hours:
+  enabled: true
+  start_hour: 9
+  end_hour: 17
+  timezone: "America/New_York"
+
+search:
+  job_titles:
+    - "Software Engineer"
+  companies:
+    - "Tech Corp"
+  locations:
+    - "San Francisco, CA"
+  keywords:
+    - "golang"
+    - "kubernetes"
+  max_results: 100
+
+connection:
+  send_note: true
+  note_templates:
+    - "Hi {{.FirstName}}, I came across your profile and would love to connect!"
+    - "Hello {{.FirstName}}, I'm impressed by your work at {{.Company}}. Let's connect!"
+
+messaging:
+  enabled: true
+  delay_days: 2
+  templates:
+    - "Thanks for connecting, {{.FirstName}}! I'd love to learn more about your work."
+
+storage:
+  database_path: "./data/automation.db"
+  cookie_path: "./data/cookies.json"
+
+logging:
+  level: "info"
+  file: "./logs/automation.log"
+  console: true
+
+stealth:
+  mouse_movement:
+    enabled: true
+    bezier_points: 4
+    overshoot_probability: 0.3
+  random_scrolling:
+    enabled: true
+    probability: 0.4
+  typing_simulation:
+    enabled: true
+    typo_probability: 0.05
+  idle_behavior:
+    enabled: true
+    hover_probability: 0.2
